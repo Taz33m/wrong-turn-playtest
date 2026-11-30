@@ -1,0 +1,25 @@
+{
+  "crossing": {
+    "version": 1,
+    "source": "ON_DEVICE",
+    "reason": null,
+    "hypotheses": [
+      {
+        "mechanism": "ambiguous-route",
+        "relation": "supports",
+        "frame": "F1",
+        "observed": "RELAY ->",
+        "invitation": "follow-route",
+        "quote": "I followed the RELAY arrow",
+        "change": "mark-next-move",
+        "metric": "finished-goal"
+      }
+    ]
+  },
+  "return": {
+    "version": 1,
+    "source": "ON_DEVICE",
+    "reason": "no-account",
+    "hypotheses": []
+  }
+}
